@@ -3,7 +3,9 @@
 Open tech jobs in your terminal: https://careerholo.com/terminal
 
 ```
-brew install amisini/tap/careerholo
+brew tap amisini/tap
+brew trust amisini/tap
+brew install careerholo
 careerholo rust remote
 ```
 
